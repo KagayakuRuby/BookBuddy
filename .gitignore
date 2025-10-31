@@ -1,0 +1,5 @@
+library.json
+.idea
+.env
+.venv
+__pycache__
