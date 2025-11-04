@@ -15,7 +15,7 @@ BookBuddy is a Python-based Command Line Interface (CLI) application designed to
 
 ### Prerequisites
 
-- Python 3.7 or higher
+- Python 3.13 or higher
 - No additional packages required (uses only standard library)
 
 ### Installation
